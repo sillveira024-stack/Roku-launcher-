@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component name="MainScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+    <children>
+        <Rectangle
+            id="background"
+            width="1920"
+            height="1080"
+            color="#0B1020" />
+        <Rectangle
+            id="accent"
+            translation="[140, 150]"
+            width="12"
+            height="110"
+            color="#8B5CF6" />
+        <Label
+            id="brand"
+            translation="[180, 145]"
+            width="1500"
+            height="110"
+            text="ROKU GLASS"
+            color="#FFFFFF"
+            font="font:LargeBoldSystemFont" />
+        <Label
+            id="subtitle"
+            translation="[180, 270]"
+            width="1500"
+            height="70"
+            text="Sua tela inicial de entretenimento"
+            color="#B9C4D8"
+            font="font:MediumSystemFont" />
+        <Rectangle
+            id="card"
+            translation="[140, 410]"
+            width="1640"
+            height="300"
+            color="#192641" />
+        <Label
+            id="cardTitle"
+            translation="[200, 465]"
+            width="1450"
+            height="80"
+            text="Bem-vindo ao Roku Glass"
+            color="#FFFFFF"
+            font="font:LargeBoldSystemFont" />
+        <Label
+            id="cardText"
+            translation="[200, 565]"
+            width="1450"
+            height="100"
+            text="Canal Roku instalado em modo de desenvolvimento."
+            color="#C7D2E5"
+            font="font:MediumSystemFont" />
+        <Label
+            id="footer"
+            translation="[140, 930]"
+            width="1640"
+            height="50"
+            text="Roku Glass • Versão 1.0"
+            color="#8F9DB5"
+            font="font:SmallSystemFont" />
+    </children>
+</component>
