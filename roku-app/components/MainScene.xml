@@ -2,62 +2,40 @@
 <component name="MainScene" extends="Scene">
     <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
     <children>
-        <Rectangle
-            id="background"
-            width="1920"
-            height="1080"
-            color="#0B1020" />
-        <Rectangle
-            id="accent"
-            translation="[140, 150]"
-            width="12"
-            height="110"
-            color="#8B5CF6" />
-        <Label
-            id="brand"
-            translation="[180, 145]"
-            width="1500"
-            height="110"
-            text="ROKU GLASS"
-            color="#FFFFFF"
-            font="font:LargeBoldSystemFont" />
-        <Label
-            id="subtitle"
-            translation="[180, 270]"
-            width="1500"
-            height="70"
-            text="Sua tela inicial de entretenimento"
-            color="#B9C4D8"
-            font="font:MediumSystemFont" />
-        <Rectangle
-            id="card"
-            translation="[140, 410]"
-            width="1640"
-            height="300"
-            color="#192641" />
-        <Label
-            id="cardTitle"
-            translation="[200, 465]"
-            width="1450"
-            height="80"
-            text="Bem-vindo ao Roku Glass"
-            color="#FFFFFF"
-            font="font:LargeBoldSystemFont" />
-        <Label
-            id="cardText"
-            translation="[200, 565]"
-            width="1450"
-            height="100"
-            text="Canal Roku instalado em modo de desenvolvimento."
-            color="#C7D2E5"
-            font="font:MediumSystemFont" />
-        <Label
-            id="footer"
-            translation="[140, 930]"
-            width="1640"
-            height="50"
-            text="Roku Glass • Versão 1.0"
-            color="#8F9DB5"
-            font="font:SmallSystemFont" />
+        <Rectangle id="background" width="1920" height="1080" color="#080D19" />
+        <Rectangle id="topGlow" translation="[0,0]" width="1920" height="8" color="#8B5CF6" opacity="0.95" />
+        <Label id="brand" translation="[110,65]" width="900" height="76" text="ROKU GLASS" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+        <Label id="clockLabel" translation="[1450,75]" width="360" height="55" text="SEU ENTRETENIMENTO" color="#AAB8D0" horizAlign="right" font="font:SmallSystemFont" />
+        <Label id="greeting" translation="[112,185]" width="1400" height="76" text="Tudo em um só lugar." color="#FFFFFF" font="font:LargeBoldSystemFont" />
+        <Label id="subtitle" translation="[115,260]" width="1400" height="55" text="Escolha um cartão usando as setas do controle remoto." color="#AAB8D0" font="font:MediumSystemFont" />
+
+        <Rectangle id="tile1" translation="[110,385]" width="500" height="265" color="#263B67" opacity="1.0" />
+        <Rectangle id="tile1inner" translation="[125,400]" width="470" height="235" color="#31558B" opacity="0.65" />
+        <Label id="tile1icon" translation="[160,430]" width="400" height="90" text="▶" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+        <Label id="tile1label" translation="[160,545]" width="400" height="65" text="YouTube" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+
+        <Rectangle id="tile2" translation="[650,385]" width="500" height="265" color="#17243B" opacity="0.92" />
+        <Rectangle id="tile2inner" translation="[665,400]" width="470" height="235" color="#263C5D" opacity="0.7" />
+        <Label id="tile2icon" translation="[700,430]" width="400" height="90" text="N" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+        <Label id="tile2label" translation="[700,545]" width="400" height="65" text="Netflix" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+
+        <Rectangle id="tile3" translation="[1190,385]" width="500" height="265" color="#17243B" opacity="0.92" />
+        <Rectangle id="tile3inner" translation="[1205,400]" width="470" height="235" color="#263C5D" opacity="0.7" />
+        <Label id="tile3icon" translation="[1240,430]" width="400" height="90" text="P" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+        <Label id="tile3label" translation="[1240,545]" width="400" height="65" text="Prime Video" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+
+        <Rectangle id="tile4" translation="[380,690]" width="500" height="220" color="#17243B" opacity="0.92" />
+        <Rectangle id="tile4inner" translation="[395,705]" width="470" height="190" color="#263C5D" opacity="0.7" />
+        <Label id="tile4icon" translation="[430,720]" width="400" height="75" text="D+" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+        <Label id="tile4label" translation="[430,815]" width="400" height="60" text="Disney+" color="#FFFFFF" font="font:MediumBoldSystemFont" />
+
+        <Rectangle id="tile5" translation="[920,690]" width="500" height="220" color="#17243B" opacity="0.92" />
+        <Rectangle id="tile5inner" translation="[935,705]" width="470" height="190" color="#263C5D" opacity="0.7" />
+        <Label id="tile5icon" translation="[970,720]" width="400" height="75" text="⚙" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+        <Label id="tile5label" translation="[970,815]" width="400" height="60" text="Configurações" color="#FFFFFF" font="font:MediumBoldSystemFont" />
+
+        <Rectangle id="infoPanel" translation="[110,945]" width="1580" height="90" color="#111D31" opacity="0.92" />
+        <Label id="infoTitle" translation="[145,958]" width="1450" height="48" text="YouTube selecionado" color="#FFFFFF" font="font:MediumBoldSystemFont" />
+        <Label id="infoHint" translation="[145,1000]" width="1450" height="35" text="Use OK para confirmar. Voltar retorna ao menu." color="#AAB8D0" font="font:SmallSystemFont" />
     </children>
 </component>
