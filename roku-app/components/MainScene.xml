@@ -1,41 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component name="MainScene" extends="Scene">
-    <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
-    <children>
-        <Rectangle id="background" width="1920" height="1080" color="#080D19" />
-        <Rectangle id="topGlow" translation="[0,0]" width="1920" height="8" color="#8B5CF6" opacity="0.95" />
-        <Label id="brand" translation="[110,65]" width="900" height="76" text="ROKU GLASS" color="#FFFFFF" font="font:LargeBoldSystemFont" />
-        <Label id="clockLabel" translation="[1450,75]" width="360" height="55" text="SEU ENTRETENIMENTO" color="#AAB8D0" horizAlign="right" font="font:SmallSystemFont" />
-        <Label id="greeting" translation="[112,185]" width="1400" height="76" text="Tudo em um só lugar." color="#FFFFFF" font="font:LargeBoldSystemFont" />
-        <Label id="subtitle" translation="[115,260]" width="1400" height="55" text="Escolha um cartão usando as setas do controle remoto." color="#AAB8D0" font="font:MediumSystemFont" />
+  <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+  <children>
+    <Rectangle id="background" width="1920" height="1080" color="#080E1B" />
+    <Rectangle id="topLine" width="1920" height="5" color="#8D70F2" opacity="0.9" />
 
-        <Rectangle id="tile1" translation="[110,385]" width="500" height="265" color="#263B67" opacity="1.0" />
-        <Rectangle id="tile1inner" translation="[125,400]" width="470" height="235" color="#31558B" opacity="0.65" />
-        <Label id="tile1icon" translation="[160,430]" width="400" height="90" text="▶" color="#FFFFFF" font="font:LargeBoldSystemFont" />
-        <Label id="tile1label" translation="[160,545]" width="400" height="65" text="YouTube" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+    <Label id="brand" translation="[105,55]" width="700" height="72" text="ROKU GLASS" color="#F7F8FF" font="font:LargeBoldSystemFont" />
+    <Label id="navHome" translation="[1250,68]" width="180" height="48" text="INÍCIO" color="#B9A7FF" horizAlign="center" font="font:SmallBoldSystemFont" />
+    <Label id="navApps" translation="[1430,68]" width="180" height="48" text="APLICATIVOS" color="#A6B2C8" horizAlign="center" font="font:SmallSystemFont" />
+    <Label id="navSettings" translation="[1630,68]" width="190" height="48" text="AJUSTES" color="#A6B2C8" horizAlign="center" font="font:SmallSystemFont" />
 
-        <Rectangle id="tile2" translation="[650,385]" width="500" height="265" color="#17243B" opacity="0.92" />
-        <Rectangle id="tile2inner" translation="[665,400]" width="470" height="235" color="#263C5D" opacity="0.7" />
-        <Label id="tile2icon" translation="[700,430]" width="400" height="90" text="N" color="#FFFFFF" font="font:LargeBoldSystemFont" />
-        <Label id="tile2label" translation="[700,545]" width="400" height="65" text="Netflix" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+    <Rectangle id="hero" translation="[100,165]" width="1720" height="245" color="#111F38" opacity="1.0" />
+    <Rectangle id="heroAccent" translation="[100,165]" width="9" height="245" color="#9B82FF" />
+    <Label id="heroEyebrow" translation="[150,202]" width="1300" height="40" text="SUA TV. DO SEU JEITO." color="#B6A5FF" font="font:SmallBoldSystemFont" />
+    <Label id="greeting" translation="[150,250]" width="1500" height="82" text="Tudo o que você gosta, em um só lugar." color="#FFFFFF" font="font:LargeBoldSystemFont" />
+    <Label id="subtitle" translation="[152,340]" width="1500" height="48" text="Use as setas do controle para navegar pelos seus aplicativos." color="#B7C2D5" font="font:MediumSystemFont" />
 
-        <Rectangle id="tile3" translation="[1190,385]" width="500" height="265" color="#17243B" opacity="0.92" />
-        <Rectangle id="tile3inner" translation="[1205,400]" width="470" height="235" color="#263C5D" opacity="0.7" />
-        <Label id="tile3icon" translation="[1240,430]" width="400" height="90" text="P" color="#FFFFFF" font="font:LargeBoldSystemFont" />
-        <Label id="tile3label" translation="[1240,545]" width="400" height="65" text="Prime Video" color="#FFFFFF" font="font:LargeBoldSystemFont" />
+    <Label id="sectionTitle" translation="[105,465]" width="900" height="55" text="SEUS APLICATIVOS" color="#F2F4FA" font="font:MediumBoldSystemFont" />
+    <Label id="sectionHint" translation="[1330,470]" width="480" height="42" text="SELECIONE COM OK" color="#7F8DA6" horizAlign="right" font="font:SmallSystemFont" />
 
-        <Rectangle id="tile4" translation="[380,690]" width="500" height="220" color="#17243B" opacity="0.92" />
-        <Rectangle id="tile4inner" translation="[395,705]" width="470" height="190" color="#263C5D" opacity="0.7" />
-        <Label id="tile4icon" translation="[430,720]" width="400" height="75" text="D+" color="#FFFFFF" font="font:LargeBoldSystemFont" />
-        <Label id="tile4label" translation="[430,815]" width="400" height="60" text="Disney+" color="#FFFFFF" font="font:MediumBoldSystemFont" />
+    <Rectangle id="tile1" translation="[105,535]" width="320" height="285" color="#1A2943" />
+    <Rectangle id="accent1" translation="[105,535]" width="320" height="7" color="#8D70F2" />
+    <Label id="tile1icon" translation="[145,590]" width="240" height="105" text="▶" color="#FFFFFF" font="font:LargeBoldSystemFont" horizAlign="center" />
+    <Label id="tile1label" translation="[130,720]" width="270" height="55" text="YouTube" color="#F8FAFF" font="font:MediumBoldSystemFont" horizAlign="center" />
 
-        <Rectangle id="tile5" translation="[920,690]" width="500" height="220" color="#17243B" opacity="0.92" />
-        <Rectangle id="tile5inner" translation="[935,705]" width="470" height="190" color="#263C5D" opacity="0.7" />
-        <Label id="tile5icon" translation="[970,720]" width="400" height="75" text="⚙" color="#FFFFFF" font="font:LargeBoldSystemFont" />
-        <Label id="tile5label" translation="[970,815]" width="400" height="60" text="Configurações" color="#FFFFFF" font="font:MediumBoldSystemFont" />
+    <Rectangle id="tile2" translation="[450,535]" width="320" height="285" color="#121E32" />
+    <Rectangle id="accent2" translation="[450,535]" width="320" height="7" color="#52617A" />
+    <Label id="tile2icon" translation="[490,590]" width="240" height="105" text="N" color="#F5F6FA" font="font:LargeBoldSystemFont" horizAlign="center" />
+    <Label id="tile2label" translation="[475,720]" width="270" height="55" text="Netflix" color="#F8FAFF" font="font:MediumBoldSystemFont" horizAlign="center" />
 
-        <Rectangle id="infoPanel" translation="[110,945]" width="1580" height="90" color="#111D31" opacity="0.92" />
-        <Label id="infoTitle" translation="[145,958]" width="1450" height="48" text="YouTube selecionado" color="#FFFFFF" font="font:MediumBoldSystemFont" />
-        <Label id="infoHint" translation="[145,1000]" width="1450" height="35" text="Use OK para confirmar. Voltar retorna ao menu." color="#AAB8D0" font="font:SmallSystemFont" />
-    </children>
+    <Rectangle id="tile3" translation="[795,535]" width="320" height="285" color="#121E32" />
+    <Rectangle id="accent3" translation="[795,535]" width="320" height="7" color="#52617A" />
+    <Label id="tile3icon" translation="[835,590]" width="240" height="105" text="P" color="#F5F6FA" font="font:LargeBoldSystemFont" horizAlign="center" />
+    <Label id="tile3label" translation="[810,720]" width="290" height="55" text="Prime Video" color="#F8FAFF" font="font:MediumBoldSystemFont" horizAlign="center" />
+
+    <Rectangle id="tile4" translation="[1140,535]" width="320" height="285" color="#121E32" />
+    <Rectangle id="accent4" translation="[1140,535]" width="320" height="7" color="#52617A" />
+    <Label id="tile4icon" translation="[1180,590]" width="240" height="105" text="D+" color="#F5F6FA" font="font:LargeBoldSystemFont" horizAlign="center" />
+    <Label id="tile4label" translation="[1165,720]" width="270" height="55" text="Disney+" color="#F8FAFF" font="font:MediumBoldSystemFont" horizAlign="center" />
+
+    <Rectangle id="tile5" translation="[1485,535]" width="320" height="285" color="#121E32" />
+    <Rectangle id="accent5" translation="[1485,535]" width="320" height="7" color="#52617A" />
+    <Label id="tile5icon" translation="[1525,590]" width="240" height="105" text="⚙" color="#F5F6FA" font="font:LargeBoldSystemFont" horizAlign="center" />
+    <Label id="tile5label" translation="[1500,720]" width="290" height="55" text="Configurações" color="#F8FAFF" font="font:MediumBoldSystemFont" horizAlign="center" />
+
+    <Rectangle id="footer" translation="[105,885]" width="1700" height="105" color="#101A2B" />
+    <Label id="infoTitle" translation="[140,900]" width="1500" height="42" text="YouTube" color="#FFFFFF" font="font:MediumBoldSystemFont" />
+    <Label id="infoHint" translation="[140,944]" width="1550" height="35" text="Setas: navegar     OK: selecionar     Voltar: retornar" color="#AAB6CA" font="font:SmallSystemFont" />
+  </children>
 </component>
